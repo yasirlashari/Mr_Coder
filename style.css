@@ -1,0 +1,208 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0077b6;
+  color: #fff;
+  padding: 15px 30px;
+}
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+.navbar ul li {
+  margin-left: 20px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+  padding: 5px 0;
+}
+.navbar a::after {
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #ffb703;
+
+}
+.navbar a:hover {
+  color: #ffb703;
+}
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  background: url('image1.jpeg') no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h2 {
+  font-size: 40px;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ffb703;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.hero button:hover {
+  background: #fb8500;
+}
+
+/* Destinations */
+.destinations {
+  padding: 50px 20px;
+  text-align: center;
+}
+.dest-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background: white;
+  border: 2px solid #ccc;
+  width: 300px;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+}
+.card h3 {
+  margin: 10px 0;
+}
+.card p {
+  padding: 0 10px 20px;
+}
+
+/* About */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+}
+.about img {
+  margin-top: 20px;
+  width: 80%;
+  border: 2px solid #ccc;
+}
+
+/* Contact */
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin: auto;
+}
+form input, form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  padding: 10px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+form button:hover {
+  background: #023e8a;
+}
+
+/* Footer */
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Logout Button */
+.logout-btn {
+  background-color: red;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+
+}
+.logout-btn:hover {
+  background-color: darkred;
+}
+
+/* ===== Login Page ===== */
+.login-body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: rgb(0, 102, 204);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+margin-top: 200px;
+}
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 520px;
+}
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0066cc;
+}
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+.form-container input:focus {
+  border-color: #0066cc;
+}
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn:hover {
+  background: #004080;
+}
