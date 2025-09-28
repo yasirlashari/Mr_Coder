@@ -16,7 +16,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #0077b6;
+  background: green;
   color: #fff;
   padding: 15px 30px;
 }
@@ -50,7 +50,7 @@ body {
 
 /* Hero */
 .hero {
-  background: url('image1.jpeg') no-repeat center/cover;
+  background: url('image1.jpg') no-repeat center/cover;
   color: white;
   text-align: center;
   padding: 100px 20px;
@@ -127,19 +127,19 @@ form input, form textarea {
 }
 form button {
   padding: 10px;
-  background: #0077b6;
+  background: green;
   color: white;
   border: none;
   border-radius: 5px;
   cursor: pointer;
 }
 form button:hover {
-  background: #023e8a;
+  background: green;
 }
 
 /* Footer */
 footer {
-  background: #0077b6;
+  background: green;
   color: white;
   text-align: center;
   padding: 15px;
@@ -162,7 +162,7 @@ footer {
 /* ===== Login Page ===== */
 .login-body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: rgb(0, 102, 204);
+  background: green;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -177,7 +177,7 @@ margin-top: 200px;
 .form-container h2 {
   text-align: center;
   margin-bottom: 20px;
-  color: #0066cc;
+  color: green;
 }
 .form-container input {
   width: 100%;
@@ -188,12 +188,12 @@ margin-top: 200px;
   outline: none;
 }
 .form-container input:focus {
-  border-color: #0066cc;
+  border-color: green;
 }
 .btn {
   width: 100%;
   padding: 12px;
-  background: #0066cc;
+  background: green;
   color: white;
   border: none;
   border-radius: 8px;
@@ -204,5 +204,5 @@ margin-top: 200px;
   text-decoration: none;
 }
 .btn:hover {
-  background: #004080;
+  background: yellow;
 }
